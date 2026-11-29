@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="ironhero"
+version="2.0.0"
+displayName="Iron Hero"
+authors="Zecker"
+description='Cinematic superhero suits, flight, abilities, HUD and Hulk mode.'
